@@ -1,5 +1,7 @@
 # MPI ping-pong and ring latency
 
+This project was part of the **Parallel Processing** course taught by **Prof. Massoud Reza Hashemi** at **Isfahan University of Technology (IUT)**. All reported benchmarks ran on the university's computing cluster.
+
 How much time does a message spend making one trip around a ring? For a 1,024-byte message, the median rose from **671.714 µs** at four ranks to **706.563 µs** at sixteen. Both rings crossed a node boundary three times. Increasing the rank count added hops within the nodes.
 
 ![Estimated one-way time for two ranks and full circuit time for three ring sizes](data/cluster-latency.png)
